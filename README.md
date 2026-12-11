@@ -1,343 +1,124 @@
 <div align="center">
 
-<img src="Documentation/Media/cosmic-observatory.svg" alt="Cosmic Observatory — AR Sistema Solar. Ilustração conceitual, não captura do aplicativo." width="100%" />
+<img src="Documentation/Media/cosmic-observatory.jpg" alt="Ilustração conceitual do Sistema Solar em realidade aumentada sobre uma mesa" width="100%" />
 
 # 🪐 AR Sistema Solar
 
 **Cosmic Observatory · Aprenda, explore e descubra em realidade aumentada.**
 
-![Unity](https://img.shields.io/badge/Unity-6000.0.23f1-102238?logo=unity&logoColor=white)
-![Android](https://img.shields.io/badge/Android-ARM64-102238?logo=android&logoColor=63DFFF)
-![URP](https://img.shields.io/badge/Render-URP%2017-102238)
+![Android](https://img.shields.io/badge/Plataforma-Android-102238?logo=android&logoColor=63DFFF)
+![Realidade aumentada](https://img.shields.io/badge/Experi%C3%AAncia-Realidade%20aumentada-102238)
+![Educação](https://img.shields.io/badge/Foco-Educa%C3%A7%C3%A3o-102238)
 ![Idioma](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-102238)
 ![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-FFCA71?labelColor=102238)
 
-[Começar](#-comece-por-aqui) · [Experiências](#-experiências) · [Arquitetura](#-arquitetura) · [Build Android](#-build-android) · [Validação](#-qualidade-e-validação) · [Roadmap](#-roadmap)
+[Proposta](#-a-proposta) · [Experiências](#-experiências) · [Interação](#-como-será-a-experiência) · [Identidade visual](#-identidade-visual) · [Próximos passos](#-próximos-passos)
+
+*Ilustração conceitual — representa a visão do projeto, não uma captura do aplicativo.*
 
 </div>
 
 ---
 
-> **Estado atual:** projeto recriado do zero, com código-fonte e assets procedurais. **Ainda não foi importado, compilado ou executado no Unity. Não há APK disponível.** Os recursos descritos como presentes existem no código, mas dependem de validação no Editor e em um Android compatível. O banner é uma ilustração conceitual.
+> 🌌 **Projeto em desenvolvimento:** este repositório apresenta a proposta do Cosmic Observatory e a visão da experiência que está sendo construída. Os recursos descritos a seguir são planejados e ainda precisam ser testados e refinados. O aplicativo ainda não está disponível para download.
 
 ## ✨ A proposta
 
-Transformar uma mesa em um pequeno observatório: posicionar o Sistema Solar no ambiente real, explorar os planetas, observar órbitas, experimentar escalas didáticas e alternar para uma representação artística de um buraco negro.
+E se fosse possível transformar uma simples mesa em um observatório espacial?
 
-A experiência foi concebida para Android com **AR Foundation + Google ARCore**, renderização **URP**, interface em português e recursos locais, sem depender de streaming de conteúdo durante a exploração.
+O **Cosmic Observatory** é uma proposta de aplicativo educacional que utiliza realidade aumentada para aproximar a astronomia do cotidiano. A ideia é permitir que o usuário explore o Sistema Solar em três dimensões, utilizando a câmera do celular para integrar planetas, estrelas e fenômenos astronômicos ao ambiente real.
 
-Três princípios orientam o projeto:
-
-- **Exploração acessível:** aprender com interação, cartões de informação, tour e quiz.
-- **Identidade própria:** painéis azul profundo, ciano para interação, dourado solar e violeta para fenômenos extremos.
-- **Transparência científica:** escalas comprimidas, sons artísticos e aproximações visuais devem ser identificados.
+Mais do que observar imagens, a proposta é tornar o aprendizado uma experiência interativa: descobrir os planetas, acompanhar seus movimentos, comparar tamanhos e explorar fenômenos do universo de maneira visual e intuitiva.
 
 ## 🔭 Experiências
 
-| Área | Presente no código | Estado de validação |
-| :--- | :--- | :--- |
-| **Sistema Solar** | Sol, oito planetas, Lua, órbitas, cinturão e cometa | Não executado no Unity |
-| **Realidade aumentada** | Superfícies horizontais, retículo, criação de âncora e uma raiz de conteúdo | Tracking e ancoragem não testados |
-| **Manipulação** | Arrastar, pinça, rotação com dois dedos, bloqueio e reposicionamento | Gestos não testados em Android |
-| **Simulação** | Relógio próprio, pausa, velocidades de 0,25× a 100× | Testes NUnit preparados, não executados |
-| **Aprendizado** | Dados planetários, comparação de tamanhos, disposição de eclipse, tour de 64 s e quiz | Revisão funcional e científica pendente |
-| **Buraco negro** | Núcleo, disco de linhas, parâmetros visuais e matéria com quantidade limitada | Aproximação inicial; efeitos avançados pendentes |
-| **Interface** | HUD em português, painel de dados, configurações e tratamento de safe area | Sem revisão visual em aparelho |
-| **Áudio** | Três sons próprios e volumes por canal em código | Sem teste auditivo; AudioMixer pendente |
-| **Demonstração** | Visualização sem tracking, destinada ao desenvolvimento | Não executada no Editor |
+### ☀️ 01 · Explore o Sistema Solar
 
-### O que as representações significam
+Visualize o Sol, os oito planetas, a Lua, o cinturão de asteroides e um cometa em uma representação tridimensional. Observe os movimentos orbitais e aproxime-se dos corpos celestes para descobrir suas características.
 
-Os tamanhos e as distâncias usam **escalas diferentes e comprimidas** para caber na mesa. Os mapas incluídos são **sintéticos e estilizados**, sem precisão cartográfica. O áudio é design sonoro artístico. O buraco negro é uma aproximação gráfica e didática, sem simulação relativística.
+- Exploração individual dos planetas.
+- Informações e curiosidades sobre os corpos celestes.
+- Visualização de órbitas e comparação entre tamanhos.
+- Representações de erupções solares e eclipses.
 
-O modo de demonstração não comprova funcionamento de RA. A disposição de eclipse ainda não representa uma implementação completa de sombras físicas.
+### 📱 02 · O universo no ambiente real
 
-## 🚀 Comece por aqui
+A proposta é que o usuário possa apontar o celular para uma superfície, como uma mesa ou o chão, e posicionar seu próprio Sistema Solar. A realidade aumentada permitirá explorar a representação de diferentes ângulos, aproximando o universo do espaço físico.
 
-### 1. Obtenha o projeto
+### ⏳ 03 · Controle o tempo
 
-```bash
-git clone https://github.com/dk-77777/Sitema-Solar_AR.git
-cd Sitema-Solar_AR
-```
+Acompanhar uma órbita pode levar anos no mundo real. No Cosmic Observatory, a intenção é permitir que o usuário altere a velocidade da simulação, pause os movimentos e observe os planetas em diferentes momentos.
 
-Esses comandos se aplicam **após o projeto ser enviado ao remoto**. Se recebeu um ZIP, extraia-o e localize a pasta que contém `Assets`, `Packages` e `ProjectSettings`.
+### 🌌 04 · Descubra um buraco negro
 
-### 2. Prepare o Unity
+Uma experiência dedicada a um dos fenômenos mais intrigantes do universo, com uma representação artística do buraco negro e de seu disco de acreção. A proposta inclui interações com matéria e efeitos visuais que despertem a curiosidade sobre esses objetos cósmicos.
 
-| Requisito | Configuração declarada |
+### 🎓 05 · Aprenda explorando
+
+O aprendizado será integrado à experiência por meio de cartões informativos, curiosidades, um tour guiado e um quiz interativo. O objetivo é incentivar a descoberta e tornar conceitos de astronomia mais acessíveis.
+
+| Experiência | O que pretende proporcionar |
 | :--- | :--- |
-| Editor | Unity **6000.0.23f1** |
-| Módulos | Android Build Support, Android SDK & NDK Tools e OpenJDK |
-| Renderização | Universal Render Pipeline |
-| Dispositivo para teste físico | Android compatível com ARCore, câmera e Serviços do Google Play para RA |
-| Conectividade de preparação | Download do Editor, módulos e pacotes |
+| 🪐 Exploração planetária | Conhecer os planetas e suas particularidades |
+| 🌍 Comparação de tamanhos | Entender as diferenças entre corpos celestes |
+| 🌘 Fenômenos astronômicos | Explorar representações de eclipses e atividade solar |
+| 🧭 Tour guiado | Descobrir o Sistema Solar de forma orientada |
+| 🧠 Quiz interativo | Testar os conhecimentos adquiridos |
+| 🕳️ Buraco negro | Despertar a curiosidade sobre fenômenos extremos |
 
-No **Unity Hub**, adicione a pasta do projeto e abra com a versão indicada. Aguarde a resolução dos pacotes antes de usar os menus do projeto.
+## 🎮 Como será a experiência
 
-> As versões estão declaradas, mas ainda não foram resolvidas e verificadas no Editor. Para migrar para Unity 6.3 LTS, preserve uma cópia e confira compatibilidade de pacotes, APIs e shaders.
+A navegação foi pensada para ser simples e intuitiva, com interações familiares a quem utiliza um celular.
 
-### 3. Gere a cena
-
-No Editor, execute:
-
-```text
-Cosmic → 1. Preparar projeto e cena
-```
-
-O gerador em [`ProjectBuilder.cs`](Assets/Editor/ProjectBuilder.cs) foi escrito para criar:
-
-- Cena `Assets/Scenes/CosmicObservatory.unity`.
-- Prefab de aplicação `Assets/Prefabs/CosmicApplication.prefab`.
-- Configurações de URP e AR Background.
-- AR Session, XR Origin, câmera e gerenciadores de planos, raycasts e âncoras.
-- Configurações Android e seleção do provedor ARCore.
-
-**Esses arquivos gerados ainda não existem no checkout inicial.** A geração exige que o código compile e que as APIs sejam compatíveis com os pacotes resolvidos. Revise o Console e o XR Project Validation antes de continuar.
-
-### 4. Execute e valide
-
-Use **Play** para inspecionar o modo de demonstração. Para RA real, compile e instale em um Android compatível, autorize a câmera e aponte para uma mesa ou piso com textura e boa iluminação.
-
-O fluxo detalhado está em [`README_EXECUCAO.md`](README_EXECUCAO.md).
-
-## 🎮 Controles previstos no código
-
-| Ação | Controle |
+| Interação | Experiência prevista |
 | :--- | :--- |
-| Posicionar | Toque em uma superfície horizontal válida |
-| Mover | Arraste sobre a superfície, com posição desbloqueada |
-| Redimensionar | Pinça com dois dedos |
-| Girar | Rotação com dois dedos |
-| Explorar um planeta | Toque no corpo ou use Anterior / Próximo |
-| Pausar o universo | Pausar / Retomar |
-| Alterar tempo | Velocidade: 0,25× → 1× → 10× → 100× |
-| Alternar experiência | Sistema Solar / Buraco negro |
-| Explorar fenômenos | Erupção, Eclipse e Lançar matéria |
-| Aprender | Tour e Quiz |
-| Ajustar acessibilidade | Rótulos, movimento reduzido, áudio e vibração |
+| 👆 Toque | Posicionar o Sistema Solar ou selecionar um planeta |
+| 🤏 Pinça | Aumentar ou diminuir o tamanho da representação |
+| 🔄 Rotação | Observar o universo por diferentes ângulos |
+| ✋ Arrastar | Reposicionar a experiência no ambiente |
+| ⏯️ Pausar e retomar | Observar os movimentos com liberdade |
+| ⏩ Alterar velocidade | Acelerar ou desacelerar o tempo da simulação |
 
-A implementação de entrada, o bloqueio de toques sobre a UI e as dimensões reais dos alvos de toque precisam ser verificados no dispositivo.
+Também estão previstas opções de áudio, vibração, rótulos e movimento reduzido, buscando uma experiência mais confortável e acessível.
 
-## 🧩 Arquitetura
+## 🎨 Identidade visual
 
-```mermaid
-flowchart TD
-    Builder[ProjectBuilder · Editor] --> Scene[Cena e configurações]
-    Scene --> AR[ARPlacementController]
-    Scene --> HUD[HUDController]
-    AR --> Tracking[Planos · Raycasts · Âncoras]
-    AR --> World[CosmicWorld]
-    HUD --> AR
-    HUD --> World
-    HUD --> Audio[AudioDirector]
-    World --> Data[PlanetData]
-    World --> Clock[SimulationClock]
-    World --> Effects[CosmicEffects]
-    World --> Assets[Texturas · Shaders · Primitivas]
-```
+Inspirado na imensidão do espaço e na atmosfera de um observatório futurista, o Cosmic Observatory pretende combinar uma interface limpa com elementos visuais imersivos.
 
-| Componente | Responsabilidade |
+| Paleta | Inspiração |
 | :--- | :--- |
-| [`ARPlacementController`](Assets/Scripts/ARPlacementController.cs) | Disponibilidade de RA, câmera, posicionamento e manipulação |
-| [`CosmicWorld`](Assets/Scripts/CosmicWorld.cs) | Construção procedural dos corpos e alternância das experiências |
-| [`PlanetData`](Assets/Scripts/PlanetData.cs) | Dados dos oito planetas e relógio de simulação independente |
-| [`CosmicEffects`](Assets/Scripts/CosmicEffects.cs) | Arcos solares procedurais com quantidade limitada |
-| [`HUDController`](Assets/Scripts/HUDController.cs) | Interface, configurações, cartões, tour e quiz |
-| [`AudioDirector`](Assets/Scripts/AudioDirector.cs) | Fontes de áudio, volumes e persistência das preferências de áudio |
-| [`ProjectBuilder`](Assets/Editor/ProjectBuilder.cs) | Geração da cena e entrada para compilação Android |
+| 🌑 Azul profundo | A imensidão e a profundidade do universo |
+| 💎 Ciano | Interações, órbitas e elementos de navegação |
+| ☀️ Dourado solar | Energia, luz e destaque para o Sol |
+| 🟣 Violeta | Mistério e fenômenos cósmicos extremos |
 
-### Estrutura do repositório
+A proposta inclui efeitos de iluminação, representações estilizadas dos planetas e uma ambientação sonora artística para complementar a exploração.
 
-```text
-Sitema-Solar_AR/
-├── Assets/
-│   ├── Editor/                 # Geração da cena e build
-│   ├── Resources/
-│   │   ├── Audio/              # Sons sintetizados originais
-│   │   └── Textures/           # Mapas planetários sintéticos
-│   ├── Scripts/                # RA, simulação, UI, dados e áudio
-│   ├── Shaders/                # Planetas e nuvens
-│   └── Tests/Editor/           # Testes NUnit preparados
-├── Documentation/
-│   ├── Media/                  # Identidade visual do repositório
-│   └── Originais/              # Prompt mestre e material da aula
-├── Packages/manifest.json      # Dependências declaradas
-├── ProjectSettings/            # Versão do Editor
-├── Tools/                      # Assets, verificações e build
-├── ASSET_MANIFEST.csv
-├── CONTINUAR_NO_OUTRO_CHAT.md
-├── DIRECAO_VISUAL.md
-├── README_EXECUCAO.md
-├── RELATORIO_VALIDACAO.md
-└── THIRD_PARTY_NOTICES.md
-```
+## 📚 Aprendizado e representação científica
 
-### Dependências declaradas
+O projeto busca aproximar ciência e criatividade. Para permitir a exploração do Sistema Solar em espaços pequenos, os tamanhos dos corpos celestes e as distâncias entre eles serão apresentados em escalas didáticas diferentes e comprimidas.
 
-| Pacote | Versão |
-| :--- | :--- |
-| Universal RP | `17.0.3` |
-| AR Foundation | `6.0.3` |
-| Google ARCore XR Plugin | `6.0.3` |
-| XR Interaction Toolkit | `3.0.5` |
-| XR Plug-in Management | `4.5.0` |
-| Input System | `1.11.2` |
-| Unity UI | `2.0.0` |
-| Test Framework | `1.4.5` |
+As imagens, os sons e os efeitos de fenômenos como eclipses e buracos negros são representações ilustrativas. A proposta não é reproduzir uma simulação científica de alta precisão, mas facilitar a compreensão de conceitos astronômicos e incentivar o interesse pelo universo.
 
-A fonte de verdade é [`Packages/manifest.json`](Packages/manifest.json). O Toolkit está declarado; a manipulação atual foi escrita diretamente no controlador de RA. A presença de um pacote não significa que todos os seus recursos sejam utilizados ou tenham sido validados.
+## 🚀 Próximos passos
 
-## 📦 Build Android
+O Cosmic Observatory ainda está sendo construído. Entre os objetivos para as próximas etapas estão:
 
-Configuração prevista pelo gerador:
-
-| Propriedade | Valor |
-| :--- | :--- |
-| Identificador | `com.cosmicobservatory.sistemasolar` |
-| Arquitetura | ARM64 |
-| Backend | IL2CPP |
-| API gráfica | OpenGLES3 |
-| Android mínimo | API 26 |
-| Target SDK | Maior versão instalada compatível; confirmar no build |
-| Orientação | Retrato |
-| Saída | `Builds/AR_SistemaSolar.apk` |
-
-### Windows · PowerShell
-
-```powershell
-$env:UNITY_EDITOR = 'C:\Program Files\Unity\Hub\Editor\6000.0.23f1\Editor\Unity.exe'
-.\Tools\build.ps1
-```
-
-### Linux · Bash
-
-```bash
-export UNITY_EDITOR='/caminho/para/Unity/Editor/Unity'
-bash Tools/build.sh
-```
-
-Também existe o menu `Cosmic → 2. Compilar APK Android` no Editor.
-
-Os scripts verificam a presença do APK e calculam SHA-256 após sucesso. O gerador solicita um build sem `BuildOptions.Development`. **Build de release, assinatura e execução real ainda precisam ser confirmados.** Chaves de assinatura não devem entrar no Git.
-
-Não há `AR_Base.apk` nem `AR_SistemaSolar.apk` nesta revisão. `Builds/`, APKs e AABs são ignorados pelo Git.
-
-## 🧪 Qualidade e validação
-
-### Verificações locais disponíveis
-
-Com Python e um ambiente virtual:
-
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\Activate.ps1
-# Linux/macOS: source .venv/bin/activate
-python -m pip install -r Tools/requirements-tools.txt
-python Tools/check_sources.py
-```
-
-A verificação estática cobre:
-
-- Parsing sintático dos arquivos C# com tree-sitter.
-- Leitura dos JSONs de dependências e assemblies.
-- Integridade SHA-256 dos 15 assets do manifesto.
-- Decodificação dos PNGs e verificação de WAV mono sem pico no limite digital.
-
-Ela **não compila C# ou shaders**, não resolve APIs Unity e não mede qualidade visual, áudio percebido ou desempenho.
-
-### Testes Unity preparados
-
-Em `Assets/Tests/Editor/CosmicTests.cs`, há cinco testes para dados planetários, pausa, velocidade, repetição de ângulo orbital e rejeição de delta de tempo negativo. Devem ser executados no **Test Runner / EditMode** após a importação.
-
-| Verificação | Resultado registrado |
-| :--- | :--- |
-| Parsing dos oito arquivos C# | Passou |
-| JSONs e 15 hashes de assets | Passaram |
-| PNGs e limites digitais dos WAVs | Passaram |
-| Sintaxe do script Bash | Passou |
-| Testes NUnit | Não executados |
-| Importação Unity e compilação de shaders | Não executadas |
-| Geração de APK | Bloqueada pela ausência do Editor no ambiente de criação |
-| Tracking, instalação e gestos Android | Não executados |
-| Desempenho, memória e aquecimento | Não medidos |
-
-Há um workflow de [verificações estáticas](.github/workflows/static-checks.yml) preparado para GitHub Actions. A execução remota só poderá ser confirmada após o envio do repositório ao GitHub.
-
-Evidências e limitações completas: [`RELATORIO_VALIDACAO.md`](RELATORIO_VALIDACAO.md).
-
-## 🎨 Arte, áudio e licenças
-
-Os recursos incluídos foram gerados por [`Tools/generate_assets.py`](Tools/generate_assets.py): **12 texturas sintéticas e três sons originais**. São disponibilizados sob **CC0 1.0**, conforme [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). A geração é determinística; os arquivos atuais estão registrados no manifesto.
-
-```bash
-python Tools/generate_assets.py
-python Tools/check_sources.py
-```
-
-A regeneração sobrescreve os assets procedurais e o manifesto: use-a apenas quando desejar regenerá-los, preservando qualquer trabalho posterior.
-
-A CC0 dos assets originais **não se aplica automaticamente ao código, aos documentos da aula, ao Unity ou às dependências**. Não há uma licença geral de código declarada nesta revisão.
-
-### Fontes previstas para aprimoramento
-
-- [Solar System Scope](https://www.solarsystemscope.com/textures/): mapas planetários, com licença a reconferir por aquisição.
-- [NASA 3D Resources](https://science.nasa.gov/3d-resources/): referências e candidatos, com condições por item.
-- [Kenney Interface Sounds](https://kenney.nl/assets/interface-sounds): candidatos para a interface.
-- [Freesound](https://freesound.org/): candidatos de sound design, com licença individual.
-- [NASA Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/): referência para revisão dos dados.
-
-Nenhum asset dessas bibliotecas foi incorporado. O acesso à Solar System Scope recebeu bloqueio de rede no ambiente de criação. Cada importação futura deve registrar procedência, licença, atribuição, resolução e alterações no manifesto.
-
-## 🛠 Roadmap
-
-### Fundação e integração
-
-- [x] Criar a estrutura de projeto, assemblies e scripts de build.
-- [x] Escrever a primeira implementação procedural e o HUD.
-- [x] Incluir assets próprios com manifesto e hashes.
-- [x] Preparar testes NUnit e verificações estáticas.
-- [ ] Resolver pacotes, compilar e corrigir incompatibilidades no Unity.
-- [ ] Gerar a cena e verificar materiais, referências e Project Validation.
-- [ ] Validar o primeiro APK funcional em Android.
-
-### Experiência e acabamento
-
-- [ ] Integrar mapas reais licenciados e revisar orientação, UV e compressão.
-- [ ] Completar atmosferas, nuvens de Vênus e luas identificadas.
-- [ ] Refinar anéis, atividade solar e visualização de eclipse.
-- [ ] Implementar distorção local, jatos e acabamento do buraco negro.
-- [ ] Adicionar inspeção isolada e comparação de distâncias.
-- [ ] Completar AudioMixer, áudio espacial e transições sonoras.
-- [ ] Revisar ancoragem, ciclo de vida Android e tratamento de permissões.
-- [ ] Validar HUD em duas proporções, safe areas e dimensões de toque.
-
-### Entrega
-
-- [ ] Executar testes Unity e testes físicos de tracking e gestos.
-- [ ] Medir CPU/GPU quando acessível, memória e sessão de dez minutos.
-- [ ] Ajustar perfis Econômico, Equilibrado e Ultra com medições.
-- [ ] Gerar APKs base/final, logs, hashes e capturas reais.
-
-## 📚 Documentação
-
-| Documento | Quando consultar |
-| :--- | :--- |
-| [Guia de execução](README_EXECUCAO.md) | Abertura no Unity e primeiros passos |
-| [Relatório de validação](RELATORIO_VALIDACAO.md) | Evidências, lacunas e próximos testes |
-| [Direção visual](DIRECAO_VISUAL.md) | Paleta, referências e acabamento |
-| [Manifesto de assets](ASSET_MANIFEST.csv) | Procedência, formato, tamanho e hashes |
-| [Créditos e direitos](THIRD_PARTY_NOTICES.md) | Escopo das licenças |
-| [Continuidade em outra tarefa](CONTINUAR_NO_OUTRO_CHAT.md) | Contexto para retomar em ambiente local |
-| [Prompt mestre](Documentation/Originais/AR_SistemaSolar_Prompt_Master.txt) | Escopo completo solicitado |
-| [Contribuição](CONTRIBUTING.md) | Rotina de desenvolvimento e revisão |
+- Aprimorar a aparência dos planetas, órbitas e efeitos astronômicos.
+- Refinar a experiência de realidade aumentada e as interações com o ambiente.
+- Ampliar e revisar os conteúdos educativos, o tour e o quiz.
+- Desenvolver o acabamento visual e sonoro da experiência com o buraco negro.
+- Testar a experiência em dispositivos Android e melhorar a usabilidade.
+- Preparar uma primeira versão funcional e divulgar imagens reais do aplicativo.
 
 ---
 
 <div align="center">
 
+### 🌠 O universo está mais perto do que você imagina.
+
 **Um observatório na palma da mão. Uma construção em andamento.**
 
-Android · Unity · Educação · Realidade aumentada
+Educação · Astronomia · Realidade aumentada · Exploração
 
 </div>
