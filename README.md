@@ -111,6 +111,13 @@ O Cosmic Observatory ainda está sendo construído. Entre os objetivos para as p
 - Testar a experiência em dispositivos Android e melhorar a usabilidade.
 - Preparar uma primeira versão funcional e divulgar imagens reais do aplicativo.
 
+## 👨‍💻 Desenvolvedores
+
+Este projeto está sendo desenvolvido por:
+
+- **Gustavo Henrique da Silva Barbosa Pereira**
+- **Louize Vinciaqui Garcia**
+
 ---
 
 <div align="center">
