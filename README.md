@@ -1,6 +1,6 @@
 <div align="center">
 
- <img src="cosmic-observatory.jpg" alt="Ilustração conceitual do Sistema Solar em realidade aumentada sobre uma mesa" width="100%" />
+<img src="cosmic-observatory.jpg" alt="Ilustração conceitual do Sistema Solar em realidade aumentada sobre uma mesa" width="100%" />
 
 # 🪐 AR Sistema Solar
 
