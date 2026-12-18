@@ -6,11 +6,11 @@
 
 | Etapa | Resultado | Evidência |
 |---|---|---|
-| Edit Mode | 36 testes de lógica passaram | [NUnit](Builds/editmode-final.xml) |
-| Play Mode | 66 verificações passaram, sem erros registrados na execução final | [Resultados](Builds/runtime-review.txt) |
-| XR para Android | 8 regras registradas, zero erros e zero avisos na validação XR | [Validação](Builds/ProjectValidation.txt) |
-| Recursos | 31 arquivos do manifesto conferidos por SHA-256, imagens decodificadas e picos dos WAVs conferidos | [Verificação](Builds/asset-check.txt) |
-| Visual | 12 vistas, segunda captura da Terra, formato compacto, mira e opções | [16 capturas](Builds/Captures) |
+| Edit Mode | 36 testes de lógica passaram | NUnit (arquivo local `Builds/editmode-final.xml`) |
+| Play Mode | 66 verificações passaram, sem erros registrados na execução final | Resultados (arquivo local `Builds/runtime-review.txt`) |
+| XR para Android | 8 regras registradas, zero erros e zero avisos na validação XR | Validação (arquivo local `Builds/ProjectValidation.txt`) |
+| Recursos | 31 arquivos do manifesto conferidos por SHA-256, imagens decodificadas e picos dos WAVs conferidos | Verificação (arquivo local `Builds/asset-check.txt`) |
+| Visual | 12 vistas, segunda captura da Terra, formato compacto, mira e opções | [16 capturas](Documentation/Capturas) |
 
 A suíte de estabilidade usa sequências de pontos em metros. A mira recusou o deslocamento simulado de 30 cm/s a 15, 30, 60 e 120 quadros por segundo. Aceitou o ruído de 1 mm do cenário sintético e exigiu nova amostragem após interrupção. A região de apoio foi testada com as duas ordens de vértices do polígono, um ponto externo e uma área insuficiente.
 
@@ -18,7 +18,7 @@ O teste de escala reproduz uma largura visível de 1 m com 60 cm livres até a b
 
 O Play Mode exercita a abertura com a Terra, a criação dos demais corpos sob demanda, o ciclo das 12 vistas, navegação, cancelamento e confirmação em plano simulado. Um touchscreen virtual injeta pinça, torção, liberação de um dedo, deslocamento, toque longo e rotação do globo. O teste do duplo toque invoca o botão do nome duas vezes e verifica posição, tamanho e orientação. A revisão também confirma que a prévia some ao cancelar.
 
-A visualização utiliza uma câmera virtual com fundo de estrelas. As mensagens do editor sobre subsistemas XR de entrada, raycast e âncora ausentes são esperadas nesse ambiente. O [perfil de memória](Builds/profile-editor.txt) inclui o editor. O [vídeo](Builds/Demonstracao-Unity.mp4) mostra as vistas renderizadas pelo Unity sem áudio.
+A visualização utiliza uma câmera virtual com fundo de estrelas. As mensagens do editor sobre subsistemas XR de entrada, raycast e âncora ausentes são esperadas nesse ambiente. O perfil de memória (arquivo local `Builds/profile-editor.txt`) inclui o editor. O vídeo (arquivo local `Builds/Demonstracao-Unity.mp4`) mostra as vistas renderizadas pelo Unity sem áudio.
 
 ## Ensaio físico pendente
 
@@ -41,7 +41,7 @@ As metas físicas são critérios propostos. A precisão do ARCore, a posição 
 
 ## Pacote de teste
 
-Consulte o [resumo da compilação](Builds/build-summary.txt), a [inspeção do APK](Builds/APK-verification.json), a [assinatura](Builds/AR_SistemaSolar.apk.signature.txt) e o [hash](Builds/SHA256SUMS). O pacote usa assinatura de teste local. A chave privada fica fora do ZIP.
+Consulte o resumo da compilação (arquivo local `Builds/build-summary.txt`), a inspeção do APK (arquivo local `Builds/APK-verification.json`), a assinatura (arquivo local `Builds/AR_SistemaSolar.apk.signature.txt`) e o [hash](Android/SHA256SUMS). O pacote usa assinatura de teste local. A chave privada fica fora do ZIP.
 
 A revisão 7 revalida o ponto no momento de soltar o dedo. O filtro rejeita coordenadas inválidas, amostras repetidas e movimentos contínuos de 8 cm/s no teste adicional a 60 quadros por segundo. A recuperação também considera rotação da âncora. A pinça usa compensação lateral quando a projeção sobre a mesa fica quase horizontal. A textura Ultra é solicitada de forma assíncrona para o corpo em foco quando o perfil e o mapa permitem.
 

@@ -1,141 +1,123 @@
-# Órbita 5.0 · Revisão 7
-
-Projeto Unity de astronomia em realidade aumentada para Android. Abra a pasta raiz no Unity 6000.6.7f1 e carregue a cena [CosmicObservatory](Assets/Scenes/CosmicObservatory.unity). O Editor inicia no modo sem câmera.
-
-[Guia de execução e compilação](README_EXECUCAO.md) · [Créditos e licenças](THIRD_PARTY_NOTICES.md)
-
-## Histórico do projeto
-
-A apresentação original do Cosmic Observatory está preservada abaixo.
 <div align="center">
 
-<img src="cosmic-observatory.jpg" alt="Ilustração conceitual do Sistema Solar em realidade aumentada sobre uma mesa" width="100%" />
+# Órbita
 
-# 🪐 AR Sistema Solar
+**O Sistema Solar em realidade aumentada para Android**
 
-**Cosmic Observatory · Aprenda, explore e descubra em realidade aumentada.**
+Posicione a Terra sobre uma mesa, gire o globo até os polos e abra a maquete para acompanhar os planetas ao redor do Sol.
 
-![Android](https://img.shields.io/badge/Plataforma-Android-102238?logo=android&logoColor=63DFFF)
-![Realidade aumentada](https://img.shields.io/badge/Experi%C3%AAncia-Realidade%20aumentada-102238)
-![Educação](https://img.shields.io/badge/Foco-Educa%C3%A7%C3%A3o-102238)
-![Idioma](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-102238)
-![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-FFCA71?labelColor=102238)
+### [Baixar Órbita 5.0 r7 para Android · 60,6 MB](https://raw.githubusercontent.com/dk-77777/Sitema-Solar_AR/main/Android/Orbita_5.0_r7.apk)
 
-[Proposta](#-a-proposta) · [Experiências](#-experiências) · [Interação](#-como-será-a-experiência) · [Identidade visual](#-identidade-visual) · [Próximos passos](#-próximos-passos)
+[Instalação](#instalação) · [Gestos](#gestos) · [Abrir no Unity](#abrir-no-unity) · [Créditos](#créditos)
 
-*Ilustração conceitual — representa a visão do projeto, não uma captura do aplicativo.*
+<img src="Documentation/Capturas/terra.png" alt="Terra na vista individual" width="23%"> <img src="Documentation/Capturas/sistema.png" alt="Maquete com as órbitas dos planetas" width="23%"> <img src="Documentation/Capturas/saturno.png" alt="Saturno e seus anéis" width="23%"> <img src="Documentation/Capturas/buraco-negro.png" alt="Buraco negro com disco de acreção" width="23%">
+
+*Capturas do Unity no modo sem câmera. [Ver as 16 imagens](Documentation/Capturas).*
 
 </div>
 
----
+## Instalação
 
-> 🌌 **Projeto em desenvolvimento:** este repositório apresenta a proposta do Cosmic Observatory e a visão da experiência que está sendo construída. Os recursos descritos a seguir são planejados e ainda precisam ser testados e refinados. O aplicativo ainda não está disponível para download.
+O APK de teste requer **Android 8.0 ou superior e processador ARM64**. Para usar a realidade aumentada, o aparelho precisa ser compatível com ARCore, ter os Serviços do Google Play para RA e permitir o acesso à câmera.
 
-## ✨ A proposta
+1. [Baixe o APK](https://raw.githubusercontent.com/dk-77777/Sitema-Solar_AR/main/Android/Orbita_5.0_r7.apk) no celular e abra o arquivo em **Downloads**.
+2. Se o Android solicitar, autorize a instalação pelo navegador ou gerenciador de arquivos usado para abrir o APK. Toque em **Instalar**.
+3. Abra **Órbita**. Para explorar sem usar a câmera, toque nos três pontos e escolha **Ver sem câmera**. Se a câmera estiver indisponível, toque no aviso que oferece esse modo.
 
-E se fosse possível transformar uma simples mesa em um observatório espacial?
+<details>
+<summary>Identificação do APK e verificação de integridade</summary>
 
-O **Cosmic Observatory** é uma proposta de aplicativo educacional que utiliza realidade aumentada para aproximar a astronomia do cotidiano. A ideia é permitir que o usuário explore o Sistema Solar em três dimensões, utilizando a câmera do celular para integrar planetas, estrelas e fenômenos astronômicos ao ambiente real.
+| Campo | Valor |
+| --- | --- |
+| Arquivo | [Orbita_5.0_r7.apk](Android/Orbita_5.0_r7.apk) |
+| Versão | 5.0 · código 7 |
+| Pacote | `com.cosmicobservatory.sistemasolar` |
+| Arquitetura | `arm64-v8a` |
+| Assinatura | Certificado de teste local · APK Signature Scheme v2 |
 
-Mais do que observar imagens, a proposta é tornar o aprendizado uma experiência interativa: descobrir os planetas, acompanhar seus movimentos, comparar tamanhos e explorar fenômenos do universo de maneira visual e intuitiva.
+Para conferir o download no PowerShell, execute o comando abaixo na pasta do arquivo e compare o resultado com o [SHA-256 publicado](Android/SHA256SUMS).
 
-## 🔭 Experiências
+```powershell
+Get-FileHash .\Orbita_5.0_r7.apk -Algorithm SHA256
+```
 
-### ☀️ 01 · Explore o Sistema Solar
+</details>
 
-Visualize o Sol, os oito planetas, a Lua, o cinturão de asteroides e um cometa em uma representação tridimensional. Observe os movimentos orbitais e aproxime-se dos corpos celestes para descobrir suas características.
+## Primeira observação em RA
 
-- Exploração individual dos planetas.
-- Informações e curiosidades sobre os corpos celestes.
-- Visualização de órbitas e comparação entre tamanhos.
-- Representações de erupções solares e eclipses.
+A Terra aparece primeiro. Aponte a câmera para uma superfície horizontal bem iluminada, de preferência com textura visível. Mova o celular devagar até o círculo de posicionamento aparecer. Ele indica quanto espaço o modelo vai ocupar.
 
-### 📱 02 · O universo no ambiente real
+Centralize o círculo na área livre e toque quando aparecer **Toque para fixar**. Mude o celular de posição para observar o globo de outro ângulo. Para ver o conjunto, toque no botão de órbitas à esquerda. Toque em um planeta da maquete para abri-lo de perto.
 
-A proposta é que o usuário possa apontar o celular para uma superfície, como uma mesa ou o chão, e posicionar seu próprio Sistema Solar. A realidade aumentada permitirá explorar a representação de diferentes ângulos, aproximando o universo do espaço físico.
+> **Se a mira não estabilizar**, procure uma área com mais detalhes e afaste a mira da borda da mesa. Se os controles sumirem, toque na tela para exibi-los novamente.
 
-### ⏳ 03 · Controle o tempo
+## Gestos
 
-Acompanhar uma órbita pode levar anos no mundo real. No Cosmic Observatory, a intenção é permitir que o usuário altere a velocidade da simulação, pause os movimentos e observe os planetas em diferentes momentos.
+| Para | Faça assim |
+| --- | --- |
+| Girar um astro | Arraste um dedo sobre o globo. |
+| Ampliar ou reduzir | Abra ou feche dois dedos. |
+| Mudar a orientação | Gire dois dedos sobre a tela. |
+| Mover na mesma superfície | Arraste a base dourada do astro ou o conjunto da maquete. |
+| Trocar de astro | Deslize sobre o nome ou use as setas. |
+| Restaurar tamanho e orientação | Toque duas vezes no nome. O ponto de apoio é mantido. |
+| Escolher outra superfície | Toque na mira ou mantenha a base pressionada por pouco mais de meio segundo. Toque no **X** para cancelar. |
+| Voltar à última vista individual | No sistema, toque novamente no botão de órbitas. |
+| Ajustar o som ou alternar a câmera | Abra o menu de três pontos. |
 
-### 🌌 04 · Descubra um buraco negro
+## O que explorar
 
-Uma experiência dedicada a um dos fenômenos mais intrigantes do universo, com uma representação artística do buraco negro e de seu disco de acreção. A proposta inclui interações com matéria e efeitos visuais que despertem a curiosidade sobre esses objetos cósmicos.
-
-### 🎓 05 · Aprenda explorando
-
-O aprendizado será integrado à experiência por meio de cartões informativos, curiosidades, um tour guiado e um quiz interativo. O objetivo é incentivar a descoberta e tornar conceitos de astronomia mais acessíveis.
-
-| Experiência | O que pretende proporcionar |
-| :--- | :--- |
-| 🪐 Exploração planetária | Conhecer os planetas e suas particularidades |
-| 🌍 Comparação de tamanhos | Entender as diferenças entre corpos celestes |
-| 🌘 Fenômenos astronômicos | Explorar representações de eclipses e atividade solar |
-| 🧭 Tour guiado | Descobrir o Sistema Solar de forma orientada |
-| 🧠 Quiz interativo | Testar os conhecimentos adquiridos |
-| 🕳️ Buraco negro | Despertar a curiosidade sobre fenômenos extremos |
-
-## 🎮 Como será a experiência
-
-A navegação foi pensada para ser simples e intuitiva, com interações familiares a quem utiliza um celular.
-
-| Interação | Experiência prevista |
-| :--- | :--- |
-| 👆 Toque | Posicionar o Sistema Solar ou selecionar um planeta |
-| 🤏 Pinça | Aumentar ou diminuir o tamanho da representação |
-| 🔄 Rotação | Observar o universo por diferentes ângulos |
-| ✋ Arrastar | Reposicionar a experiência no ambiente |
-| ⏯️ Pausar e retomar | Observar os movimentos com liberdade |
-| ⏩ Alterar velocidade | Acelerar ou desacelerar o tempo da simulação |
-
-Também estão previstas opções de áudio, vibração, rótulos e movimento reduzido, buscando uma experiência mais confortável e acessível.
-
-## 🎨 Identidade visual
-
-Inspirado na imensidão do espaço e na atmosfera de um observatório futurista, o Cosmic Observatory pretende combinar uma interface limpa com elementos visuais imersivos.
-
-| Paleta | Inspiração |
-| :--- | :--- |
-| 🌑 Azul profundo | A imensidão e a profundidade do universo |
-| 💎 Ciano | Interações, órbitas e elementos de navegação |
-| ☀️ Dourado solar | Energia, luz e destaque para o Sol |
-| 🟣 Violeta | Mistério e fenômenos cósmicos extremos |
-
-A proposta inclui efeitos de iluminação, representações estilizadas dos planetas e uma ambientação sonora artística para complementar a exploração.
-
-## 📚 Aprendizado e representação científica
-
-O projeto busca aproximar ciência e criatividade. Para permitir a exploração do Sistema Solar em espaços pequenos, os tamanhos dos corpos celestes e as distâncias entre eles serão apresentados em escalas didáticas diferentes e comprimidas.
-
-As imagens, os sons e os efeitos de fenômenos como eclipses e buracos negros são representações ilustrativas. A proposta não é reproduzir uma simulação científica de alta precisão, mas facilitar a compreensão de conceitos astronômicos e incentivar o interesse pelo universo.
-
-## 🚀 Próximos passos
-
-O Cosmic Observatory ainda está sendo construído. Entre os objetivos para as próximas etapas estão:
-
-- Aprimorar a aparência dos planetas, órbitas e efeitos astronômicos.
-- Refinar a experiência de realidade aumentada e as interações com o ambiente.
-- Ampliar e revisar os conteúdos educativos, o tour e o quiz.
-- Desenvolver o acabamento visual e sonoro da experiência com o buraco negro.
-- Testar a experiência em dispositivos Android e melhorar a usabilidade.
-- Preparar uma primeira versão funcional e divulgar imagens reais do aplicativo.
-
-## 👨‍💻 Desenvolvedores
-
-Este projeto está sendo desenvolvido por:
-
-- **Gustavo Henrique da Silva Barbosa Pereira**
-- **Louize Vinciaqui Garcia**
-
----
+As **12 vistas** incluem o Sol, os oito planetas, a Lua, a maquete do Sistema Solar e uma representação de um buraco negro. As dimensões e distâncias da maquete foram adaptadas para caber no ambiente.
 
 <div align="center">
-
-### 🌠 O universo está mais perto do que você imagina.
-
-**Um observatório na palma da mão. Uma construção em andamento.**
-
-Educação · Astronomia · Realidade aumentada · Exploração
-
+<img src="Documentation/Capturas/sol.png" alt="Superfície do Sol" width="22%"> <img src="Documentation/Capturas/marte.png" alt="Superfície de Marte" width="22%"> <img src="Documentation/Capturas/jupiter.png" alt="Faixas atmosféricas de Júpiter" width="22%"> <img src="Documentation/Capturas/lua.png" alt="Crateras da Lua" width="22%">
 </div>
 
+Experimente girar Saturno até ver os anéis de perfil. Depois, aproxime a Lua para observar as crateras e compare a superfície com as faixas de Júpiter. Na vista do buraco negro, observe como o disco de acreção parece se curvar ao redor do centro.
+
+## Abrir no Unity
+
+1. Clone o repositório ou [baixe o projeto em ZIP](https://github.com/dk-77777/Sitema-Solar_AR/archive/refs/heads/main.zip) e extraia os arquivos.
+2. No Unity Hub, adicione a pasta que contém `Assets`, `Packages` e `ProjectSettings`. Use **Unity 6000.6.7f1** com Android Build Support, SDK, NDK e OpenJDK.
+3. Abra a cena [CosmicObservatory](Assets/Scenes/CosmicObservatory.unity) e pressione **Play** para iniciar a simulação sem câmera.
+
+```bash
+git clone https://github.com/dk-77777/Sitema-Solar_AR.git
+cd Sitema-Solar_AR
+```
+
+### Compilar para Android
+
+Com o Editor fechado, execute na raiz do projeto pelo PowerShell do Windows. Se o Unity estiver em outra pasta, defina a variável de ambiente `UNITY_EDITOR` com o caminho de `Unity.exe`.
+
+```powershell
+& .\Tools\build.ps1
+```
+
+O script executa as verificações e gera `Builds/AR_SistemaSolar.apk`. A pasta [Android](Android) guarda o APK publicado. O menu **Cosmic** também permite regenerar a cena e compilar. Salve alterações manuais em uma cópia da cena antes de regenerá-la.
+
+### Onde encontrar o código
+
+| Área | Arquivos |
+| --- | --- |
+| Detecção de superfícies e ancoragem | [ARPlacementController](Assets/Scripts/ARPlacementController.cs) · [PoseWindow](Assets/Scripts/PoseWindow.cs) · [SurfaceFit](Assets/Scripts/SurfaceFit.cs) |
+| Entrada e gestos | [TouchInput](Assets/Scripts/TouchInput.cs) · [ModelGesture](Assets/Scripts/ModelGesture.cs) |
+| Astros e efeitos | [Catálogo](Assets/Scripts/CosmicWorld.Catalog.cs) · [CosmicVisuals](Assets/Scripts/CosmicVisuals.cs) · [Shaders](Assets/Shaders) |
+| Interface e som | [HUDController](Assets/Scripts/HUDController.cs) · [AudioDirector](Assets/Scripts/AudioDirector.cs) |
+| Configuração | [Dependências](Packages/manifest.json) · [Qualidade gráfica](Assets/Scripts/QualityController.cs) · [Ferramentas](Tools) |
+
+O projeto usa C#, URP 17.6.0, AR Foundation 6.6.2 e ARCore XR Plugin 6.6.2.
+
+## Validação da revisão 7
+
+O [relatório da versão](RELATORIO_VALIDACAO.md) registra **36 testes de Edit Mode** e **66 verificações de Play Mode** aprovados. A validação XR passou pelas oito regras sem erros ou avisos. A compilação Android terminou com cinco avisos e nenhum erro.
+
+A posição da maquete em superfícies reais, a recuperação do rastreamento, a oclusão e o desempenho em sessões longas ainda precisam de validação em aparelhos físicos.
+
+## Créditos
+
+**Desenvolvimento** · Gustavo Henrique da Silva Barbosa Pereira e Louize Vinciaqui Garcia.
+
+Os mapas planetários são de Solar System Scope / INOVE, sob CC BY 4.0. O projeto inclui modelos produzidos no Blender, áudio original e um efeito de interface de Kenney. Consulte os [créditos e licenças](THIRD_PARTY_NOTICES.md) e o [manifesto dos recursos](ASSET_MANIFEST.csv) para conferir as fontes, adaptações e condições de uso.
+
+[Guia de execução](README_EXECUCAO.md) · [Direção visual](DIRECAO_VISUAL.md) · [Modelagem](Documentation/Modeling)

@@ -4,7 +4,7 @@ Aplicativo Android de astronomia em realidade aumentada. O ícone tem um planeta
 
 ## Usar no celular
 
-Instale [AR_SistemaSolar.apk](Builds/AR_SistemaSolar.apk) em um Android ARM64 compatível com ARCore. Autorize a câmera. Aponte para uma mesa bem iluminada e mova o celular devagar.
+Instale [Orbita_5.0_r7.apk](Android/Orbita_5.0_r7.apk) em um Android ARM64 compatível com ARCore. Autorize a câmera. Aponte para uma mesa bem iluminada e mova o celular devagar.
 
 1. A Terra é a seleção inicial. Escolha outro astro pelas setas ou deslize sobre o nome.
 2. Mire o centro da área livre. O círculo indica o diâmetro previsto. Toque quando aparecer “Toque para fixar”.
