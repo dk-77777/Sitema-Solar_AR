@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &605823927204822593
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3004273561175416686}
+  - component: {fileID: 4601206672348020507}
+  - component: {fileID: 3202085942896320452}
+  - component: {fileID: 4102947305016110730}
+  m_Layer: 0
+  m_Name: CosmicApplication
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3004273561175416686
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 605823927204822593}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4601206672348020507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 605823927204822593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fbd673672985324bd6dcb9fe008fdf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cosmic.Runtime::Cosmic.ARPlacementController
+  Planes: {fileID: 0}
+  Rays: {fileID: 0}
+  Anchors: {fileID: 0}
+  Camera: {fileID: 0}
+  World: {fileID: 0}
+  Status: "Inicializando\u2026"
+  Demo: 0
+  Vibrate: 1
+  MenuOpen: 0
+--- !u!114 &3202085942896320452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 605823927204822593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 747b97dc5b44852479847e1d1437b962, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cosmic.Runtime::Cosmic.ObjectSpawner
+  catalog: {fileID: 11400000, guid: 3b697fdbdfa77af4995f920aa28135b2, type: 2}
+--- !u!114 &4102947305016110730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 605823927204822593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0804cd2f254b52ff81b3f0f9988b45fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cosmic.Runtime::Cosmic.HUDController
+  AR: {fileID: 4601206672348020507}

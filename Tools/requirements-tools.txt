@@ -1,0 +1,4 @@
+numpy
+Pillow
+tree-sitter
+tree-sitter-c-sharp

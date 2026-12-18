@@ -1,3 +1,12 @@
+# Órbita 5.0 · Revisão 7
+
+Projeto Unity de astronomia em realidade aumentada para Android. Abra a pasta raiz no Unity 6000.6.7f1 e carregue a cena [CosmicObservatory](Assets/Scenes/CosmicObservatory.unity). O Editor inicia no modo sem câmera.
+
+[Guia de execução e compilação](README_EXECUCAO.md) · [Créditos e licenças](THIRD_PARTY_NOTICES.md)
+
+## Histórico do projeto
+
+A apresentação original do Cosmic Observatory está preservada abaixo.
 <div align="center">
 
 <img src="cosmic-observatory.jpg" alt="Ilustração conceitual do Sistema Solar em realidade aumentada sobre uma mesa" width="100%" />
@@ -129,3 +138,4 @@ Este projeto está sendo desenvolvido por:
 Educação · Astronomia · Realidade aumentada · Exploração
 
 </div>
+

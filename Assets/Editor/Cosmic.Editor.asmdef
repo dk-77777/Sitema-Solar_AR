@@ -1,0 +1,19 @@
+{
+  "name": "Cosmic.Editor",
+  "references": [
+    "Cosmic.Runtime", "Unity.ugui",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems",
+    "Unity.XR.CoreUtils",
+    "Unity.InputSystem",
+    "Unity.XR.Management",
+    "Unity.XR.Management.Editor",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.XR.CoreUtils.Editor",
+    "Unity.XR.ARCore.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

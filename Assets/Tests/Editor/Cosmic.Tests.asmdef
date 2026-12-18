@@ -1,0 +1,1 @@
+{"name": "Cosmic.Tests", "references": ["Cosmic.Runtime"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"]}

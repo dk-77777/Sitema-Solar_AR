@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 379ff23987ef1824eb8c90bfec78616a, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: Cosmic.Runtime::Cosmic.ExperienceCatalog
+  items:
+  - title: Sistema Solar
+    prefab: {fileID: 6002778295100192521, guid: 4614fdf19d682a84b97da529e6f4da54, type: 3}
+  - title: Sol
+    prefab: {fileID: 0}
+  - title: "Merc\xFArio"
+    prefab: {fileID: 0}
+  - title: "V\xEAnus"
+    prefab: {fileID: 0}
+  - title: Terra
+    prefab: {fileID: 0}
+  - title: Marte
+    prefab: {fileID: 0}
+  - title: "J\xFApiter"
+    prefab: {fileID: 0}
+  - title: Saturno
+    prefab: {fileID: 0}
+  - title: Urano
+    prefab: {fileID: 0}
+  - title: Netuno
+    prefab: {fileID: 0}
+  - title: Lua
+    prefab: {fileID: 0}
+  - title: Buraco negro
+    prefab: {fileID: 7742034102303801319, guid: 8a08162361e58654ea388205fe0b82d1, type: 3}
+  planet: {fileID: 7472573035420298420, guid: e4927ae142f271449be61450940ac1dc, type: 3}
+  orbit: {fileID: 1363412903357869246, guid: 0173ff8d1cc71c045abb92e991875e9c, type: 3}
+  hud: {fileID: 6546940103700596807, guid: 4bbb8c00f9e0a3f4aa6b605bc392fbe9, type: 3}
+  effects: {fileID: 254905447353319243, guid: 1595dfa9c310f854eae5411f321b44ac, type: 3}
+  near: {fileID: 362789407061330849, guid: c5a198566975a604dbf487b1c24b6393, type: 3}
+  far: {fileID: 5420207453452836874, guid: c1a0ef6e55d8b3843a117b10773b8fe2, type: 3}
+  rock: {fileID: 4013275331872712965, guid: 683f81359e1c29d4da68ae7f0f0b46d3, type: 3}
